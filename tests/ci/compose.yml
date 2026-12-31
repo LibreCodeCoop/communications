@@ -13,7 +13,7 @@ services:
       - ../..:/var/www/html/custom_apps/communications
       - ${NC_RUNTIME_DIR:-../../.ci/runtime}/libresign:/var/www/html/custom_apps/libresign:ro
   postgres:
-    image: postgres:17-alpine
+    image: postgres:19-alpine
     profiles: ["postgresql"]
     restart: "no"
     environment:
@@ -25,7 +25,7 @@ services:
       interval: 3s
       retries: 40
   mariadb:
-    image: mariadb:11.8.9
+    image: mariadb:13.1.2
     profiles: ["mariadb"]
     restart: "no"
     environment:
