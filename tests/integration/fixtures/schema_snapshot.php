@@ -108,6 +108,16 @@ foreach ($expected as $tableName => $contract) {
 		// Databases normalize types, defaults and autoincrement differently.
 		// Verify the migration's full declaration on SQLite, and the portable
 		// nullability/length contract on PostgreSQL and MariaDB.
+		if ($isSqlite) {
+			// SQLite reports default values as text, and it stores every
+			// autoincrement key as INTEGER, whatever size was declared.
+			if (is_int($column['default'])) {
+				$column['default'] = (string)$column['default'];
+			}
+			if ($column['autoincrement'] && $column['type'] === 'biginttype') {
+				$column['type'] = 'integertype';
+			}
+		}
 		if ($isSqlite && $found !== $column) {
 			$failures[] = "Column differs: {$tableName}.{$name}";
 		} elseif (!$isSqlite && (
