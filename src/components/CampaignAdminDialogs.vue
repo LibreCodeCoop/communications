@@ -119,20 +119,24 @@ const adminQueuedOrReservedDeliveriesLabel = t(
 			</p>
 			<div v-else-if="metricsData" class="cc-native-metrics-grid">
 				<section>
-					<strong>{{ metricsData.estimatedImpressions }}</strong
-					><span>{{ adminEstimatedImpressionsLabel }}</span>
+					<strong>{{ metricsData.estimatedImpressions }}</strong><span>{{
+						adminEstimatedImpressionsLabel
+					}}</span>
 				</section>
 				<section>
-					<strong>{{ metricsData.clicks }}</strong
-					><span>{{ adminClicksLabel }}</span>
+					<strong>{{ metricsData.clicks }}</strong><span>{{
+						adminClicksLabel
+					}}</span>
 				</section>
 				<section>
-					<strong>{{ metricsData.dismissals }}</strong
-					><span>{{ adminDismissalsLabel }}</span>
+					<strong>{{ metricsData.dismissals }}</strong><span>{{
+						adminDismissalsLabel
+					}}</span>
 				</section>
 				<section>
-					<strong>{{ metricsData.queuedOrClaimed }}</strong
-					><span>{{ adminQueuedOrReservedDeliveriesLabel }}</span>
+					<strong>{{ metricsData.queuedOrClaimed }}</strong><span>{{
+						adminQueuedOrReservedDeliveriesLabel
+					}}</span>
 				</section>
 			</div>
 			<!-- TRANSLATORS Close the current preview or dialog. -->
@@ -163,8 +167,7 @@ const adminQueuedOrReservedDeliveriesLabel = t(
 				{{
 					t('communications', 'To confirm, enter the exact internal name')
 				}}
-				<strong>{{ deleteTarget?.name }}</strong
-				>.
+				<strong>{{ deleteTarget?.name }}</strong>.
 			</p>
 			<!-- TRANSLATORS Short label for an option or field in the publications management screen. -->
 			<NcTextField
