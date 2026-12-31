@@ -20,11 +20,30 @@ updates:
     directory: /
     patterns: ["*"]
     multi-ecosystem-group: all-dependencies
+    ignore:
+      # @typescript-eslint/parser accepts TypeScript below 6.1 only.
+      - dependency-name: "typescript"
+        versions: [">=6.1"]
+      # @nextcloud/stylelint-config accepts Stylelint 17 only.
+      - dependency-name: "stylelint"
+        versions: [">=18"]
+      # Vite 8 accepts Sass 1 only.
+      - dependency-name: "sass"
+        versions: [">=2"]
+      # The project runs on Node 24.
+      - dependency-name: "@types/node"
+        versions: [">=25"]
 
   - package-ecosystem: docker-compose
     directory: /tests/ci
     patterns: ["*"]
     multi-ecosystem-group: all-dependencies
+    ignore:
+      # Newest database versions that Nextcloud supports.
+      - dependency-name: "postgres"
+        versions: [">=19"]
+      - dependency-name: "mariadb"
+        versions: [">=13"]
 
   - package-ecosystem: github-actions
     directory: /
