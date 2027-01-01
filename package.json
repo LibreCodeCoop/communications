@@ -42,7 +42,7 @@
     "@nextcloud/l10n": "4.0.0",
     "@nextcloud/router": "3.2.0",
     "@nextcloud/vue": "9.15.0",
-    "@uiw/codemirror-theme-material": "4.25.16",
+    "@uiw/codemirror-theme-material": "4.25.18",
     "pinia": "4.1.1",
     "vue": "^3.5.18",
     "vue-codemirror6": "1.9.1"
@@ -55,7 +55,7 @@
     "@stryker-mutator/core": "10.3.0",
     "@stryker-mutator/vitest-runner": "10.3.0",
     "@types/node": "24.19.5",
-    "@typescript-eslint/parser": "8.77.0",
+    "@typescript-eslint/parser": "8.79.0",
     "@vitejs/plugin-vue": "^6.1.2",
     "@vitest/coverage-v8": "5.1.2",
     "@vue/tsconfig": "0.9.1",
